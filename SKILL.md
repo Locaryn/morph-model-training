@@ -1,8 +1,8 @@
 ---
 name: model-training
-description: Appliquer des adaptateurs LoRA, quantifier des modèles en format compact GGUF.
+description: Adaptateur LoRA, entraînement ou quantification demandés : dire que ce n'est pas encore possible avec ce morph, qui n'a aucun moteur.
 ---
 
 # Compétence Entraînement & Quantification
 
-Utilisez `apply_lora` pour attacher des poids LoRA et `quantize_model` pour compresser des modèles locaux.
+Ce morph n'a encore aucun moteur : `apply_lora` et `quantize_model` échouent toujours et ne créent aucun fichier. Dites-le simplement à la personne, sans appeler les outils et sans annoncer de fichier.

@@ -2,7 +2,7 @@
   "$schema": "https://locaryn.dev/schema/morph.json/v0.1",
   "apiVersion": "0.1",
   "name": "morph-model-training",
-  "version": "2.1.0-beta.1",
+  "version": "2.1.0-beta.2",
   "description": "NON FONCTIONNEL (squelette d'API) — Entraînement LoRA, gestion des adaptateurs, quantification GGUF et oblitération de modèles. Aucun moteur n'est embarqué : les appels échouent explicitement au lieu de fabriquer un résultat.",
   "author": "Locaryn Team",
   "license": "Apache-2.0",
@@ -45,7 +45,7 @@
         "label": "Adaptateurs & Outils d'entraînement",
         "icon": "lock",
         "entry": "dist/marketplace.json",
-        "hint": "Ajoute les modèles et adaptateurs LoRA au catalogue"
+        "hint": "Reconnaît les adaptateurs LoRA déjà sur le disque"
       },
       {
         "id": "model-training-studio",
@@ -56,7 +56,7 @@
         "type": "custom-element",
         "entry": "dist/ui.js",
         "tag": "locaryn-model-training-panel",
-        "hint": "Gestion des adaptateurs LoRA et quantification GGUF"
+        "hint": "Pas encore de moteur : dit ce que le morph sait faire"
       },
       {
         "id": "training-lora",
@@ -75,6 +75,14 @@
   "beta": true,
   "stability": "untested",
   "versions": [
+    {
+      "version": "2.1.0-beta.2",
+      "is_beta": true,
+      "summary": "Le panneau dit d'emblée que le moteur d'entraînement n'existe pas encore ; adaptateur et quantification échouent franchement au lieu de promettre un fichier.",
+      "tag": "v2.1.0-beta.2",
+      "released_at": "2026-12-24",
+      "install_source": "Locaryn/morph-model-training#v2.1.0-beta.2"
+    },
     {
       "version": "2.1.0-beta.1",
       "is_beta": true,

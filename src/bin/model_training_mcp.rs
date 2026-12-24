@@ -19,6 +19,10 @@ async fn main() {
             Ok(request) => handle_request(request).await,
             Err(error) => error_response(Value::Null, -32700, format!("JSON invalide : {error}")),
         };
+        // Une notification n'attend pas de réponse.
+        if response.is_null() {
+            continue;
+        }
         if let Ok(serialized) = serde_json::to_string(&response) {
             println!("{serialized}");
             let _ = std::io::stdout().flush();
@@ -67,7 +71,7 @@ fn tools_list() -> Value {
         "tools": [
             {
                 "name": "apply_lora",
-                "description": "Applique un adaptateur LoRA sur un modèle de base.",
+                "description": "Pas encore disponible : ce morph ne charge aucun modèle, l'appel échoue toujours. Ne pas l'appeler ; dire à la personne que ce n'est pas possible.",
                 "inputSchema": {
                     "type": "object",
                     "properties": {
@@ -80,7 +84,7 @@ fn tools_list() -> Value {
             },
             {
                 "name": "quantize_model",
-                "description": "Quantifie un modèle FP16/FP32 vers un format compact GGUF (Q4_K_M, Q8_0).",
+                "description": "Pas encore disponible : ce morph n'a aucun quantificateur, l'appel échoue toujours. Ne pas l'appeler ; dire à la personne que ce n'est pas possible.",
                 "inputSchema": {
                     "type": "object",
                     "properties": {
